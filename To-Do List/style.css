@@ -1,0 +1,249 @@
+@import url('https://fonts.googleapis.com/css2?family=Ancizar+Serif:ital,wght@0,300..900;1,300..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Oswald:wght@200..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Ancizar Serif", serif;
+}
+
+html,
+body{
+    background-color: gray;
+}
+
+header{
+    text-align: center;
+    background-color: rgb(101, 139, 139);
+}
+
+img{
+    height: 120px;
+}
+
+.nav{
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+    position: relative;
+}
+
+.nav a {
+    color: black;
+    font-size: 1.5rem;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.nav-item {
+    width: 50%;
+    text-align: center;
+    padding: 10px 0;
+    cursor: pointer;
+}
+
+.underline {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 50%;
+    height: 3px;
+    background-color: black;
+    transition: 0.3s ease;
+}
+
+.main{
+    padding: 30px;
+}
+
+.search-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.search{
+    height: 7vh;
+    padding: 10px;
+    border-radius: 30px 0 0 30px;
+    width: 36vw;
+    background-color: rgb(201, 219, 235);
+    border: none;
+    outline: none;
+    font-size: 1.2rem;
+}
+
+.btn{
+    height: 7vh;
+    padding: 7px;
+    border-radius: 0 30px 30px 0;
+    border: none;
+    color: white;
+    font-weight: 600;
+    width: 5vw;
+    outline: none;
+    font-size: 1.5rem;
+    background-color: rgb(100, 194, 215);
+}
+
+.container{
+    display: none;
+    margin: 40px;
+    background-color: rgb(163, 176, 179);
+    font-size: 25px;
+    padding: 20px;
+    width: 50%;
+    left: 22%;
+    border-radius: 20px;
+    position: relative;
+}
+
+.containerMain{
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+
+}
+
+.check{
+    width : 18px;
+    height : 15px;
+    cursor : pointer;
+}
+
+.text{
+    cursor: pointer;
+    line-height: 1.7;
+    padding-left: 5px;
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+}
+
+.delete-btn {
+  left: 91%;
+  position: absolute;
+  padding: 15px;
+  background: none;     
+  border: none;         
+  cursor: pointer;      
+  color: red;           
+  font-size: 18px;     
+  margin-left: 10px;    
+  vertical-align: middle;
+}
+
+.delete-btn i {
+  pointer-events: none; 
+}
+
+.clear-div{
+    display: none;
+}
+
+.clear-btn {
+  left: 70%;
+  position: relative;
+  background: none;     
+  border: none;         
+  cursor: pointer;      
+  color: red;           
+  font-size: 28px;     
+  margin-left: 10px;    
+  vertical-align: middle;
+}
+
+.clear-btn i {
+  pointer-events: none; 
+}
+
+.clear{
+    top: 50%;
+    position: relative;
+    left: 70%;
+    line-height: 2;
+}
+
+@media (max-width : 768px) {
+    .search{
+        width: 40vh;
+        font-size: 26px;
+    }
+
+    .btn{
+        width: 6vh;
+        font-size: 26px;
+    }
+
+    .container{
+        width: 68%;
+        left: 11%;
+    }
+
+    .containerMain{
+        font-size: 27px;
+        overflow-wrap: break-word;
+    }
+
+    .check{
+        width: 15px;
+        height: 15px;
+    }
+
+    .delete-btn{
+        left: 86%;
+        padding: 18px;
+        font-size: 22px;
+    }
+
+    .clear-btn{
+        left: 56%;
+        font-size: 31px;
+        vertical-align: baseline;
+    }
+
+    .clear{
+        left: 57%;
+        font-size: 24px;
+    }
+}
+
+
+@media (max-width : 600px){
+    .search{
+        font-size: 15px;
+    }
+    .btn{
+        font-size: 15px;
+    }
+    .container{
+        width: 100%;
+        margin: 40px 0 0 0;
+        left: 0;
+    }
+
+    .containerMain{
+        font-size: 16px;
+        overflow-wrap: break-word;
+    }
+
+    .check{
+        width: 9px;
+        height: 9px;
+    }
+
+    .delete-btn{
+        left: 83%;
+        padding: 10px;
+        font-size: 13px;
+    }
+
+    .clear-btn{
+        left: 50%;
+        font-size: 18px;
+        vertical-align: baseline;
+    }
+
+    .clear{
+        left: 50%;
+        font-size: 18px;
+    }
+}

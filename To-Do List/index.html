@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="style.css"/>
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+  />
+</head>
+<body>
+    <header>
+        <img src="v6se52tbj-removebg-preview.png" alt="TO-DO List">
+    
+    <nav class="nav">
+
+        <div class="personal">
+            <a href="#" class="nav-item active">Personal</a>
+        </div>
+
+        <div class="Professional">
+            <a href="#" class="nav-item">Professional</a>
+        </div>
+
+        <div class="underline">
+        </div>
+
+    </nav>
+    </header>
+
+<!-- Personal Part -->
+
+    <div class="main personal-section">
+    
+    <div class="search-container">
+
+    <input class="search personal-input" type="text" placeholder="What do you need to do ?" >
+        
+        <button onclick="clickBtn('personal')" class="btn">
+            Add
+        </button>
+
+    </div>
+
+    <div class="container personal-container">
+
+        <div class="containerMain personal-main">
+        </div>
+
+        <div class="clear-div">
+        <button class="clear-btn" onclick="clearCompleted('personal')"><i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <label class="clear"  for="text">Clear Completed</label>
+        </div>
+    </div>
+
+    </div>
+    
+
+<!-- Professional Part -->
+
+<div class="main professional-section" style="display: none;">
+
+    <div class="search-container">
+        <input class="search professional-input" type="text" placeholder="Add Some Professional task .....">
+        <button onclick="clickBtn('professional')" class="btn">Add</button>
+    </div>
+
+    <div class="container professional-container">
+        <div class="containerMain professional-main"></div>
+        <div class="clear-div">
+            <button class="clear-btn" onclick="clearCompleted('professional')">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <label class="clear">Clear Completed</label>
+        </div>
+    </div>
+
+</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
